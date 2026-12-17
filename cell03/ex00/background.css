@@ -1,0 +1,8 @@
+button {
+    width: 100px;
+    height: 100px;
+    margin: 30px;
+    padding: 20px;
+    box-sizing: border-box;
+    transition: width 0.2s ease, height 0.2s ease;
+}
