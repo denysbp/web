@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculator</title>
+</head>
+<body>
+    <form>
+        <input type="text" id="left" inputmode="numeric" aria-label="Left operand">
+        <select aria-label="Operator">
+            <option>+</option>
+            <option>-</option>
+            <option>*</option>
+            <option>/</option>
+            <option>%</option>
+        </select>
+        <input type="text" id="right" inputmode="numeric" aria-label="Right operand">
+        <input type="submit" value="Try me!">
+    </form>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $("form").on("submit", function (event) {
+            event.preventDefault();
+            const left = $("#left").val().trim();
+            const right = $("#right").val().trim();
+            const operator = $("select").val();
+            if (!/^\d+$/.test(left) || !/^\d+$/.test(right)) {
+                alert("Error :(");
+                return;
+            }
+
+            const a = Number(left);
+            const b = Number(right);
+            let result;
+            if (b === 0 && (operator === "/" || operator === "%")) {
+                result = "It's over 9000!";
+            } else {
+                switch (operator) {
+                    case "+": result = a + b; break;
+                    case "-": result = a - b; break;
+                    case "*": result = a * b; break;
+                    case "/": result = a / b; break;
+                    case "%": result = a % b; break;
+                }
+            }
+            console.log(result);
+            alert(result);
+        });
+
+        setInterval(() => alert("Please, use me..."), 30000);
+    </script>
+</body>
+</html>
