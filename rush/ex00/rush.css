@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    color: #172d28;
+}
+.pokemon-card {
+    border-radius: 1.5rem;
+}
+.img-circle img {
+    max-width: 100%;
+}
+.cv {
+    background: #f0f7f3;
+    padding-top: 4rem;
+}
+.cv nav, .cv footer {
+    background: #102f29;
+    color: white;
+}
+.cv nav {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(.6rem, 3vw, 2rem);
+    height: 4rem;
+    font-size: clamp(.78rem, 3vw, 1rem);
+}
+.cv a {
+    color: inherit;
+    text-underline-offset: .3em;
+}
+.cv a:hover {
+    color: #6de8ae;
+}
+.cv main, .contacts {
+    width: min(90%, 54rem);
+    margin: auto;
+}
+.cv section, .contacts {
+    padding: clamp(2rem, 7vw, 5rem) 0;
+    scroll-margin-top: 4rem;
+}
+#perfil {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    border-bottom: 1px solid #aac9bb;
+}
+#perfil img {
+    border-radius: 50%;
+    width: min(12rem, 55vw);
+    height: auto;
+    border: .5rem solid white;
+}
+.cv h1 {
+    font-size: clamp(2rem, 6vw, 4rem);
+    letter-spacing: -.05em;
+}
+.cv h2 {
+    margin-bottom: 1.5rem;
+}
+.cv h3 {
+    font-size: 1.25rem;
+    margin-top: 2rem;
+}
+.cv p {
+    max-width: 62ch;
+    line-height: 1.7;
+}
+.contacts a {
+    display: inline-block;
+    margin: .5rem 1rem .5rem 0;
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .pokemon-card { transition: none; }
+    .pokemon-card:hover { transform: none; }
+}

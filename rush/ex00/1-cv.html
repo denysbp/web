@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo – Alex Martins</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        body { background: linear-gradient(160deg, #f8f9fa 0%, #e7edf8 100%); }
+        .avatar { width: 8rem; height: 8rem; }
+        .timeline-item { border-left: 2px solid #dee2e6; }
+        .timeline-item::before { content: ""; position: absolute; left: -7px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #212529; }
+        #sobre, #experiencia, #contacto { scroll-margin-top: 6rem; }
+        @media print {
+            nav { display: none !important; }
+            header, footer, .btn { color: #000 !important; background: #fff !important; }
+            .text-white-50 { color: #555 !important; }
+            body { background: #fff; }
+        }
+    </style>
+</head>
+<body class="min-vh-100">
+    <nav class="navbar navbar-dark bg-dark shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-semibold" href="rush.html">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAYFBMVEX///8AAADZ2dnh4eE0NDSoqKgZGRnOzs4GBgYoKCjs7Ozy8vK2traAgIBPT0/8/PxxcXFsbGygoKBlZWUfHx89PT0uLi53d3eLi4tYWFivr69ERESZmZm8vLxgYGARERHU44wuAAACy0lEQVR4nO2bf3ubIBSFNbHZNKNJF2N/bvv+33K1ayoiJ4IX4n2enfdfRN6cXglgWhSEEEIIIYQQQnoO6418KgEn6yp0TfeGWtqtQOoB3fXRvqoGIze/UPdquRTOaeQEpKp98SODVFhOQKp+Hze9VGhOfqn3nHJIBTv5pLqPUVNLHUL/dl6pqilySIXn5JHqPsdMK4VzOnqudqU+c0otBXMyvqsdqe5rxJRScTm5UtaAKaVi6mki1VnjpZOKzWksNRounVTEXDCVqhu7IZnUMTYnW8oZLJVUfE6W1DinZFIwp4crnS5SnTtUGqklOX1JtY3bkERqQT0NUt1m0pBAKuY7eCo1zSmJ1KJ6ukh5ckogtTinDyn3uUskhXOa3UzVZe3LSSwV/91i0frqKYEUdDoFbDq99dQDt1iTGc2DKKei2KOGJ3TbZ9hlANZTSE6YF3Tb3XxQOKe5ueA6P9FtX0EJ2mCnPDnVzMkG5hTw4B1wjUuUVOZ0h24bMGvmygk6aczpLMnpt0TpipMkp2OenF4V1pMoJ1k94bkgYGGQKSc4Z8rqSeQEc7oPyOnxxjlV8zkJ13QQUU6Z1nR4RS7JSbZWgS9ingNqHM/jeXLq5tfjN1/TqcxpvXrKk9OKzx10Om83sVifAs9PsMaH3tsO9W7bXSzWVn2Hbut9P9HzNsym2wr1XoAlBV7XYinT5pH6LpB6svcPSqRMqU+qP4rRJmVKfVL/jqx0SZlSn9TlaE+TlLk0KJIajkD1SJmhQY2UfVSsRcrYDUqkxkfqOqTMuEGFlPvqQYOUcRsUSE2cRlKwd1Ypz2mKJbV/uYsF7gnCpaY5iX4o2H8OsZTPSSjVSKW8TitL+Z1uIfUHXXREJ4ain+mGSX1DbGBLwOtaodStoRSlKEUpSlGKUpSi1P8kVa4otT/fA0RLf6kVYr3/hCSEEEIIIYQQQkh+/gIbGDfCy/oUjgAAAABJRU5ErkJggg==" alt="" width="32" height="32" class="bg-white rounded-circle p-1">
+                Voltar
+            </a>
+            <ul class="navbar-nav flex-row flex-wrap gap-3">
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre mim</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experiencia">Experiência</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+            <button type="button" class="btn btn-outline-light btn-sm rounded-pill px-3" onclick="window.print()">Imprimir / PDF</button>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <!-- Parte 1: foto, nome e cargo -->
+        <header id="sobre" class="bg-dark text-white rounded-4 shadow p-4 mb-4 d-flex flex-column flex-md-row align-items-center gap-4 text-center text-md-start">
+           
+            <img style="border-radius: 100%;border: #000 3px solid;width: 150px;height: 150px;" src="data:image/webp;base64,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" class="img-fluid" alt="Charmander">
+        
+            <div>
+                <h1 class="fw-bold mb-1">lgrodrig</h1>
+                <p class="lead text-white-50 mb-0">estudante da 42</p>
+            </div>
+        </header>
+
+        <!-- Parte 2: experiência profissional e competências -->
+    <div id="experiencia" class="row g-4">
+            <div class="col-lg-8">
+                <section class="card border-0 rounded-4 shadow-sm mb-4">
+                    <div class="card-body p-4">
+                        <h2 class="h5 fw-bold text-uppercase border-bottom pb-2 mb-3">Experiência</h2>
+                        <div class="timeline-item ps-4 pb-3 position-relative">
+                            <div class="d-flex flex-wrap justify-content-between gap-2">
+                                <h3 class="h6 fw-bold mb-0">Estagiário de Desenvolvimento Web</h3>
+                                <span class="badge bg-light text-dark border">2025 – 2026</span>
+                            </div>
+                            <p class="text-primary small mb-1">Estúdio Pixel Fictício</p>
+                            <p class="text-muted mb-0">Criação de páginas responsivas com Bootstrap e correção de erros em sites de clientes.</p>
+                        </div>
+                        <div class="timeline-item ps-4 pb-3 position-relative">
+                            <div class="d-flex flex-wrap justify-content-between gap-2">
+                                <h3 class="h6 fw-bold mb-0">Programador Freelancer</h3>
+                                <span class="badge bg-light text-dark border">2024 – 2025</span>
+                            </div>
+                            <p class="text-primary small mb-1">Projetos independentes</p>
+                            <p class="text-muted mb-0">Desenvolvimento de pequenos sites para negócios locais, do desenho à publicação.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="col-lg-4">
+                <section class="card border-0 rounded-4 shadow-sm mb-4">
+                    <div class="card-body p-4">
+                        <h2 class="h5 fw-bold text-uppercase border-bottom pb-2 mb-3">Competências</h2>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between small"><span>HTML e CSS</span><span class="text-muted">90%</span></div>
+                            <div class="progress" style="height: 6px;">
+                                <div class="progress-bar bg-dark" role="progressbar" aria-label="HTML e CSS" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between small"><span>Bootstrap</span><span class="text-muted">85%</span></div>
+                            <div class="progress" style="height: 6px;">
+                                <div class="progress-bar bg-dark" role="progressbar" aria-label="Bootstrap" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between small"><span>JavaScript</span><span class="text-muted">70%</span></div>
+                            <div class="progress" style="height: 6px;">
+                                <div class="progress-bar bg-dark" role="progressbar" aria-label="JavaScript" style="width: 70%;" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between small"><span>C</span><span class="text-muted">75%</span></div>
+                            <div class="progress" style="height: 6px;">
+                                <div class="progress-bar bg-dark" role="progressbar" aria-label="C" style="width: 75%;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between small"><span>Git</span><span class="text-muted">80%</span></div>
+                            <div class="progress" style="height: 6px;">
+                                <div class="progress-bar bg-dark" role="progressbar" aria-label="Git" style="width: 80%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- Parte 3: links de contacto -->
+        <footer id="contacto" class="bg-dark text-white rounded-4 shadow p-4 text-center">
+            <h2 class="h5 fw-bold text-uppercase mb-3">Contacto</h2>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                    <a class="btn btn-outline-light rounded-pill px-4" href="mailto:alex.martins@example.com">Email</a>
+                    <a class="btn btn-outline-light rounded-pill px-4" href="tel:+351900000000">Telefone</a>
+                    <a class="btn btn-outline-light rounded-pill px-4" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="btn btn-outline-light rounded-pill px-4" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>
